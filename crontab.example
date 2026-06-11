@@ -1,0 +1,18 @@
+# ============================================================================
+# crontab.example — AIHOT Daily Pipeline
+#
+# Runs every day at 08:00 Beijing time (CST, UTC+8).
+#
+# Adjust the hour field based on your server's timezone:
+#   - If server timezone is UTC:     0 0 * * *   (00:00 UTC = 08:00 CST)
+#   - If server timezone is CST:     0 8 * * *   (08:00 CST)
+#   - If server timezone is other:   calculate the offset
+#
+# To check your server timezone:  timedatectl | grep "Time zone"
+# ============================================================================
+
+# Example for UTC server (recommended — unambiguous):
+0 0 * * * /bin/bash /devSpaceIT/wangqingrui/Projects/aihot/scripts/run_once.sh >> /devSpaceIT/wangqingrui/Projects/aihot/logs/cron.log 2>&1
+
+# Example for CST server:
+# 0 8 * * * /bin/bash /devSpaceIT/wangqingrui/Projects/aihot/scripts/run_once.sh >> /devSpaceIT/wangqingrui/Projects/aihot/logs/cron.log 2>&1

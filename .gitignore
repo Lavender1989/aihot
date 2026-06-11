@@ -1,0 +1,13 @@
+# Environment variables (contains secrets - do not commit)
+.env
+
+# Generated output files
+output/
+
+# Log files
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
